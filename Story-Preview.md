@@ -70,3 +70,7 @@ This must be placed *before* `<!-- more -->`.
     </div>
 </div>
 ```
+
+# Options
+- `reverse`: Placed on alongside the `preview-wrapper` div. Moves the preview image to the right.
+- `<a character="Name" title="Name"></a>`: Displays characters. See [Stylesheet](https://github.com/enstars/tl-utils/blob/main/bubble/enst.css).
