@@ -12,7 +12,7 @@ Using [Hexo Bubble](https://github.com/enstars/hexo-bubble)...
 
 **Pre-2021**
 ```html
-<div class="minitalk" character="Wataru">
+<div class="minitalk" character="Character">
     <div class="minitalk-option">
         <div class="minitalk-option_header">
             Option 1
