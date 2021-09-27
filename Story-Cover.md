@@ -1,5 +1,7 @@
 This must be placed *under* `<!-- more -->`.
 
+# Syntax
+
 ```html
 <style>
     .preview-wrapper {
@@ -610,3 +612,8 @@ This must be placed *under* `<!-- more -->`.
     </div>
 </div>
 ```
+
+# Options
+- `mobile-reverse`: Placed on alongside the `story-wrapper` div. Moves the cover image to the right on smaller screens.
+- `<a character="Name" title="Name"></a>`: Displays characters. See [Stylesheet](https://github.com/enstars/tl-utils/blob/main/bubble/enst.css).
+- `<a id="none">`: Turns a link gray for untranslated chapters.
