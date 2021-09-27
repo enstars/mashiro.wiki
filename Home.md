@@ -1,5 +1,5 @@
 # About
-Some css utilities for Ensemble Stars translators, for those who are willing to take the extra step for pretty layouts. Optimized for use in [Hexo](https://hexo.io/) using [NexT Mashiro](https://github.com/enstars/next-mashiro)
+Some css utilities for Ensemble Stars translators, for those who are willing to take the extra step for pretty layouts. Optimized for use in [Hexo](https://hexo.io/) with the [NexT Mashiro](https://github.com/enstars/next-mashiro) theme.
 
 # Usage
 Place these under `<head>`.
