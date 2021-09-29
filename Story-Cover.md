@@ -4,16 +4,15 @@ This must be placed *under* `<!-- more -->`.
 
 ```html
 <style>
-    .preview-wrapper {
+    .preview-wrapper { /* in case jquery doesn't work */
         display: none;
     }
-    @media (max-width: 567px) {
+    @media (max-width: 567px) { /* for NexT Mashiro: makes padding smaller on mobile */
         .post-block {
             padding: 5px 10px 8px !important;
         }
     }
 </style>
-<script src="https://cdn.jsdelivr.net/gh/enstars/tl-utils@1.2.4/merged.min.js"></script> <!-- important -->
 
 <div class="story-wrapper mobile-reverse" style="--storyColor: #965e7d;--storyColor-rgb: 150,94,125;--storyColor-h: 326.8;--storyColor-s: 23%;--storyColor-l: 47.8%;">
     <div class="grid-wrapper">
@@ -247,12 +246,6 @@ This must be placed *under* `<!-- more -->`.
                                     <div class="single bloomed">
                                         <img src="/tl/img/enst/sanctuary/assets/card_rectangle2_2887_evolution.webp">
                                     </div>
-                                    <!-- <div class="quotes__wrapper">
-                                        <div class="quotes">
-                                            <div class="unbloomed">......? Where...am I?</div>
-                                            <div class="bloomed">---</div>
-                                        </div>
-                                    </div> -->
                                 </div>
                                 <div class="lightbox">
                                     <div class="card__name">[Secret Sanctuary] Wataru Hibiki</div>
@@ -286,12 +279,6 @@ This must be placed *under* `<!-- more -->`.
                                     <div class="single bloomed">
                                         <img src="/tl/img/enst/sanctuary/assets/card_rectangle2_2888_evolution.webp">
                                     </div>
-                                    <!-- <div class="quotes__wrapper">
-                                        <div class="quotes">
-                                            <div class="unbloomed">It was so normal back then... Peaceful, even.</div>
-                                            <div class="bloomed">???</div>
-                                        </div>
-                                    </div> -->
                                 </div>
                                 <div class="lightbox">
                                     <div class="card__name">[Sanctuary of Great Improvement] Tomoya Mashiro</div>
@@ -322,12 +309,6 @@ This must be placed *under* `<!-- more -->`.
                                     <div class="single bloomed">
                                         <img src="/tl/img/enst/sanctuary/assets/card_rectangle2_2889_evolution.webp">
                                     </div>
-                                    <!-- <div class="quotes__wrapper" style="--quote-height:3.6em">
-                                        <div class="quotes">
-                                            <div class="unbloomed">I'm not gonna go around mixing up my fantasies with reality, 'kay?!</div>
-                                            <div class="bloomed">???</div>
-                                        </div>
-                                    </div> -->
                                 </div>
                                 <div class="lightbox">
                                     <div class="card__name">[Sanctuary of Confusion] Tori Himemiya</div>
@@ -358,12 +339,6 @@ This must be placed *under* `<!-- more -->`.
                                     <div class="single bloomed">
                                         <img src="/tl/img/enst/sanctuary/assets/card_rectangle2_2890_evolution.webp">
                                     </div>
-                                    <!-- <div class="quotes__wrapper">
-                                        <div class="quotes">
-                                            <div class="unbloomed">Whadda hell're ya plannin'?!</div>
-                                            <div class="bloomed">???</div>
-                                        </div>
-                                    </div> -->
                                 </div>
                                 <div class="lightbox">
                                     <div class="card__name">[Distant Sanctuary] Nazuna Nito</div>
@@ -394,12 +369,6 @@ This must be placed *under* `<!-- more -->`.
                                     <div class="single bloomed">
                                         <img src="/tl/img/enst/sanctuary/assets/card_rectangle2_2891_evolution.webp">
                                     </div>
-                                    <!-- <div class="quotes__wrapper">
-                                        <div class="quotes">
-                                            <div class="unbloomed">A</div>
-                                            <div class="bloomed">A</div>
-                                        </div>
-                                    </div> -->
                                 </div>
                                 <div class="lightbox">
                                     <div class="card__name">[Sanctuary of Realization] Eichi Tenshouin</div>
@@ -430,12 +399,6 @@ This must be placed *under* `<!-- more -->`.
                                     <div class="single bloomed">
                                         <img src="/tl/img/enst/sanctuary/assets/card_rectangle2_2892_evolution.webp">
                                     </div>
-                                    <!-- <div class="quotes__wrapper">
-                                        <div class="quotes">
-                                            <div class="unbloomed">A</div>
-                                            <div class="bloomed">A</div>
-                                        </div>
-                                    </div> -->
                                 </div>
                                 <div class="lightbox">
                                     <div class="card__name">[Sanctuary of Progression] Yuzuru Fushimi</div>
@@ -466,12 +429,6 @@ This must be placed *under* `<!-- more -->`.
                                     <div class="single bloomed">
                                         <img src="/tl/img/enst/sanctuary/assets/card_rectangle2_2893_evolution.webp">
                                     </div>
-                                    <!-- <div class="quotes__wrapper">
-                                        <div class="quotes">
-                                            <div class="unbloomed">A</div>
-                                            <div class="bloomed">A</div>
-                                        </div>
-                                    </div> -->
                                 </div>
                                 <div class="lightbox">
                                     <div class="card__name">[Slowed-Down Sanctuary] Mitsuru Tenma</div>
@@ -502,12 +459,6 @@ This must be placed *under* `<!-- more -->`.
                                     <div class="single bloomed">
                                         <img src="/tl/img/enst/sanctuary/assets/card_rectangle2_2894_evolution.webp">
                                     </div>
-                                    <!-- <div class="quotes__wrapper">
-                                        <div class="quotes">
-                                            <div class="unbloomed">A</div>
-                                            <div class="bloomed">A</div>
-                                        </div>
-                                    </div> -->
                                 </div>
                                 <div class="lightbox">
                                     <div class="card__name">[Sanctuary of Honest Effort] Hajime Shino</div>
@@ -611,6 +562,11 @@ This must be placed *under* `<!-- more -->`.
         </div>
     </div>
 </div>
+
+<script> <!-- IMPORTANT! removes story preview -->
+$(document).ready(function() {
+    $('.preview-wrapper').remove();
+</script>
 ```
 
 # Options
