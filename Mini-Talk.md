@@ -4,7 +4,7 @@
 # Usage
 You *must* place this Javascript file before `<!-- more -->`.
 ```html
-<script src="https://cdn.jsdelivr.net/gh/enstars/tl-utils@1.2.4/merged.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/enstars/mashiro@1.2.4/merged.min.js"></script>
 ```
 
 # Syntax
