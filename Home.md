@@ -5,10 +5,9 @@ A CSS library for Ensemble Stars translators, for those who are willing to take 
 Place these under `<head>`.
 
 ```
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/enstars/mashiro@{version}/merged.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/enstars/mashiro@{version}/enst.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/enstars/mashiro@{version}/mashiro.min.css">
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/enstars/mashiro@{version}/merged.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/enstars/mashiro@{version}/index.min.js"></script>
 ```
 
 `{version}` = Latest version, if possible. Could also use `@latest`
